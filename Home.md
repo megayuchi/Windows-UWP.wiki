@@ -19,12 +19,12 @@ Source code that was demonstrated at MS Techdays 2015 in SEOUL ( https://doc.co/
 
  [Build]
 
-1. Download latest ffmpeg build. ( https://github.com/FFmpeg/FFmpeg )
-1. Build ffmpeg for WinRT. ( https://trac.ffmpeg.org/wiki/CompilationGuide/WinRT )
-1. Copy ffmpeg's binary files to Windows-UWP\FFMPEG_UWP\ffmpeg folder.
-1. Run copy_dlls.bat in Windows-UWP\FFMPEG_UWP folder.
-1. Build  Windows-UWP\FFMPEG_UWP\Decoder\Decoder.vcxproj Project.
-1. Build and run Windows-UWP\FFMPEG_UWP\D3DVideoPlayer\D3DVideoPlayer.vcxproj Project.
+  1. Download latest ffmpeg build. ( https://github.com/FFmpeg/FFmpeg )
+  1. Build ffmpeg for WinRT. ( https://trac.ffmpeg.org/wiki/CompilationGuide/WinRT )
+  1. Copy ffmpeg's binary files to Windows-UWP\FFMPEG_UWP\ffmpeg folder.
+  1. Run copy_dlls.bat in Windows-UWP\FFMPEG_UWP folder.
+  1. Build  Windows-UWP\FFMPEG_UWP\Decoder\Decoder.vcxproj Project.
+  1. Build and run Windows-UWP\FFMPEG_UWP\D3DVideoPlayer\D3DVideoPlayer.vcxproj Project.
 
 ---
  
