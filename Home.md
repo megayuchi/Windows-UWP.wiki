@@ -12,7 +12,8 @@ Source code that was demonstrated at MS Techdays 2015 in SEOUL ( https://doc.co/
 
 * FFMPEG_UWP - DirectX 11 and ffmepg interop sample in UWP.   
 
-[Build]   
+[Build]
+
 1. Download latest ffmpeg build. ( https://github.com/FFmpeg/FFmpeg )
 1. Build ffmpeg for WinRT. ( https://trac.ffmpeg.org/wiki/CompilationGuide/WinRT )
 1. Copy ffmpeg's binary files to Windows-UWP\FFMPEG_UWP\ffmpeg folder.
