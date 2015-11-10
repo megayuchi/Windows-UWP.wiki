@@ -19,3 +19,4 @@ Source code that was demonstrated at MS Techdays 2015 in SEOUL ( https://doc.co/
 5. Build  Windows-UWP\FFMPEG_UWP\Decoder\Decoder.vcxproj Project.
 6. Build and run Windows-UWP\FFMPEG_UWP\D3DVideoPlayer\D3DVideoPlayer.vcxproj Project.
 
+1. 
