@@ -5,10 +5,12 @@ Source code that was demonstrated at MS Techdays 2015 in SEOUL ( https://doc.co/
 1. Windows 10 build 10240 or later
 2. Visual Studio 2015
 
-
+---
 * RefClass - ref class sample in UWP.
+---
 
 * FileOpenUWP - File Open Sample in UWP. 
+---
 
 * FFMPEG_UWP - DirectX 11 and ffmepg interop sample in UWP.   
 * [Build]
@@ -19,5 +21,6 @@ Source code that was demonstrated at MS Techdays 2015 in SEOUL ( https://doc.co/
 1. Run copy_dlls.bat in Windows-UWP\FFMPEG_UWP folder.
 1. Build  Windows-UWP\FFMPEG_UWP\Decoder\Decoder.vcxproj Project.
 1. Build and run Windows-UWP\FFMPEG_UWP\D3DVideoPlayer\D3DVideoPlayer.vcxproj Project.
+---
 
  
