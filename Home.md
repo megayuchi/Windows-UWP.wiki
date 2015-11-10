@@ -12,11 +12,11 @@ Source code that was demonstrated at MS Techdays 2015 in SEOUL ( https://doc.co/
 
 * FFMPEG_UWP - DirectX 11 and ffmepg interop sample in UWP.
 * [Build]
-1. Download latest ffmpeg build. ( https://github.com/FFmpeg/FFmpeg )
-2. Build ffmpeg for WinRT. ( https://trac.ffmpeg.org/wiki/CompilationGuide/WinRT )
-3. copy ffmpeg's binary files to Windows-UWP\FFMPEG_UWP\ffmpeg folder.
-4. run copy_dlls.bat in Windows-UWP\FFMPEG_UWP folder.
-5. Build  Windows-UWP\FFMPEG_UWP\Decoder\Decoder.vcxproj Project.
-6. Build and run Windows-UWP\FFMPEG_UWP\D3DVideoPlayer\D3DVideoPlayer.vcxproj Project.
+1.Download latest ffmpeg build. ( https://github.com/FFmpeg/FFmpeg )
+2.Build ffmpeg for WinRT. ( https://trac.ffmpeg.org/wiki/CompilationGuide/WinRT )
+3.Copy ffmpeg's binary files to Windows-UWP\FFMPEG_UWP\ffmpeg folder.
+4.Run copy_dlls.bat in Windows-UWP\FFMPEG_UWP folder.
+5.Build  Windows-UWP\FFMPEG_UWP\Decoder\Decoder.vcxproj Project.
+6.Build and run Windows-UWP\FFMPEG_UWP\D3DVideoPlayer\D3DVideoPlayer.vcxproj Project.
 
-1. 
+ 
